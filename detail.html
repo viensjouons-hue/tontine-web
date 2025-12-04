@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <title>Détail groupe</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a href="index.html" style="display: inline;text-decoration: none; margin: 0 5px;width: auto; height: 40px;">
+        <img src="icones/fleche.png" width="30" height="30" alt="">
+    </a>
+    <h1 id="groupeNom" style="display: inline;"></h1>
+
+    <section id="resume">
+        <p>Montant total : <strong id="total"></strong> FCFA</p>
+        <p>Épargné : <strong id="epargne"></strong> FCFA (<span id="pourcent"></span> %)</p>
+        <div class="bar">
+            <div id="barInt"></div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Tableau des paiements</h2>
+        <div id="tableWrap"></div>
+    </section>
+
+    <section>
+        <h2>Tour actuel</h2>
+        <p id="msgTotal"></p>
+        <p>Bénéficiaire : <select id="benef"></select></p>
+        <button id="btnRecu" disabled>Marquer comme reçu</button>
+    </section>
+
+    <section id="receivedSec">
+        <h2>Participants ayant déjà reçu</h2>
+        <ol id="receivedList"></ol>
+    </section>
+
+    <h2>Actions</h2>
+    <section class="actions">
+        <button id="btnCsv">Télécharger CSV</button>
+        <button id="btnReset">Réinitialiser le groupe</button>
+        <button id="btnSupp" class="danger">Supprimer le groupe</button>
+    </section>
+
+    <script src="detail.js"></script>
+</body>
+
+</html>

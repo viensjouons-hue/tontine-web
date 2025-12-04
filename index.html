@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Tontine Manager</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Mes groupes d’épargne</h1>
+
+  <section id="create">
+    <h2>Créer un groupe</h2>
+    <form id="groupForm">
+      <input type="text" id="nomGroupe" placeholder="Nom du groupe" required>
+      <input type="number" id="montantTotal" placeholder="Montant total (FCFA)" required>
+      <input type="date" id="debut" required>
+      <input type="date" id="fin" required>
+      <select id="periode">
+        <option value="day">Chaque jour</option>
+        <option value="month">Chaque mois</option>
+      </select>
+      <fieldset id="participants">
+        <legend>Participants</legend>
+        <div class="participantLine">
+          <input type="text" placeholder="Nom" required>
+          <input type="tel" placeholder="Téléphone">
+        </div>
+      </fieldset>
+      <button type="button" id="addParticipant">+ Ajouter</button>
+      <button type="submit">Enregistrer le groupe</button>
+    </form>
+  </section>
+
+  <section id="list">
+    <h2>Liste des groupes</h2>
+    <ul id="groupList"></ul>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

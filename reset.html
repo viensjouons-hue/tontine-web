@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Réinitialisation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="center-box">
+  <h1>🔄 Groupe réinitialisé</h1>
+  <p>Tous les paiements ont été remis à zéro.</p>
+  <button onclick="backToDetail()">Retour au détail</button>
+
+  <script>
+    const params = new URLSearchParams(location.search);
+    const id = params.get('id');
+    function backToDetail() {
+      location.href = `detail.html?id=${id}`;
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+:root{
+  --primaire:#006E1A;
+  --secondaire:#FFAB00;
+  --bg:#F5F5F5;
+  --text:#212121;
+}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);margin:0;padding:1rem}
+h1,h2{color:var(--primaire)}
+input,select,button{width:100%;padding:.5rem;margin:.25rem 0;border:1px solid #ccc;border-radius:4px}
+button{background:var(--primaire);color:#fff;border:none;cursor:pointer}
+button:hover{opacity:.9}
+fieldset{border:1px solid #ccc;border-radius:4px;margin:.5rem 0}
+.participantLine{display:flex;gap:.5rem}
+#groupList{list-style:none;padding:0}
+#groupList li{background:#fff;border:1px solid #ddd;border-radius:4px;padding:1rem;margin:.5rem 0;display:flex;justify-content:space-between;align-items:center}
+.bar{width:100%;height:10px;background:#e0e0e0;border-radius:5px;overflow:hidden;margin:.25rem 0}
+.bar>div{height:100%;background:var(--primaire)}.actions{margin-top:2rem;text-align:center}
+.danger{background:var(--secondaire)}
+#participants{list-style:none;padding:0}
+#participants li{display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;border-bottom:1px solid #ddd}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{padding:.4rem;border:1px solid #ddd;text-align:center}
+th{background:var(--primaire);color:#fff}
+td input{transform:scale(1.2);accent-color:var(--primaire)}
+#tableWrap{overflow-x:auto;max-width:100vw}
+.checkLabel{display:flex;flex-direction:column;align-items:center;font-size:.75rem}
+.checkLabel input{margin-bottom:.2rem}
+.cellValue{color:#555}
+/* Verrou visuel */
+#btnRecu:disabled{opacity:.5;cursor:not-allowed}
+
+/* Message sous le bouton */
+#msgTotal{font-weight:bold;margin:.5rem 0}
+
+/* Montant sous la case */
+.checkLabel{display:flex;flex-direction:column;align-items:center;font-size:.75rem}
+.checkLabel input{margin-bottom:.2rem}
+.cellValue{color:#555}.center-box{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100vh;text-align:center}
+.center-box button{margin-top:1rem}

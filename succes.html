@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Tour validé</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="center-box">
+  <h1>✅ Tour validé !</h1>
+  <p>Les paiements ont été remis à zéro et le bénéficiaire suivant est désigné.</p>
+  <button onclick="backToDetail()">Retour au détail</button>
+
+  <script>
+    // récupère l'id qui était dans l'URL
+    const params = new URLSearchParams(location.search);
+    const id = params.get('id');
+    function backToDetail() {
+      location.href = `detail.html?id=${id}`;
+    }
+  </script>
+</body>
+</html>
